@@ -1,7 +1,7 @@
 <h1>Next CRM Change Log</h1>
 <p>Next CRM &mdash; Integrating Frappe CRM seamlessly with ERPNext's CRM Module</p>
-<p>Discuss forum link: </p> <a
-        href="https://discuss.frappe.io/t/next-crm-integrating-frappe-crm-seamlessly-with-erpnexts-crm-module/138001">https://discuss.frappe.io/t/next-crm-integrating-frappe-crm-seamlessly-with-erpnexts-crm-module/138001</a>
+<p>Discuss forum</p> <a
+        href="https://discuss.frappe.io/t/next-crm-integrating-frappe-crm-seamlessly-with-erpnexts-crm-module/138001">link</a>
 <p>GitHub repo link: <a
         href="https://www.google.com/url?q=https://github.com/rtCamp/next-crm&amp;sa=D&amp;source=editors&amp;ust=1732616433070738&amp;usg=AOvVaw3sYL22WLc4ma0Ss_6TJ9W-">https://github.com/rtCamp/next-crm</a>
 </p>
