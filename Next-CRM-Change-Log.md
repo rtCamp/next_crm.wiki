@@ -1,4 +1,3 @@
-<h1>Next CRM Change Log</h1>
 <p>Next CRM &mdash; Integrating Frappe CRM seamlessly with ERPNext's CRM Module</p>
 <p>Discuss forum link: </p>
 <p>GitHub repo link: <a
