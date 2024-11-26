@@ -6,7 +6,7 @@
 </p>
 <h2>DocType replacements at a glance</h2>
 <p>In Next CRM, we have replaced several DocTypes from Frappe CRM with the corresponding DocTypes from ERPNext. Below is a quick comparison of the replacements:</p>
-<p>For more detailed information, including the module each replacement belongs to, newly introduced fields, and other changes, please proceed to the <a href="https://github.com/rtCamp/next-crm/wiki#doctype-changes-in-detail">next section</a></p>
+<p>For more detailed information, including the module each replacement belongs to, newly introduced fields, and other changes, please proceed to the <a href="https://github.com/rtCamp/next-crm/wiki/Next-CRM-Change-Log#doctype-changes-in-detail">next section</a></p>
 <table>
     <tr>
         <th colspan="1" rowspan="1">
