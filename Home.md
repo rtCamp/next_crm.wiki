@@ -110,7 +110,15 @@
             <p>FCRM Note</p>
         </td>
         <td colspan="1" rowspan="1">
-            <p>NCRM Note</p>
+            <p>CRM Note</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" rowspan="1">
+            <p>CRM Contacts</p>
+        </td>
+        <td colspan="1" rowspan="1">
+            <p>Contact</p>
         </td>
     </tr>
 </table>
@@ -144,22 +152,12 @@
     </tr>
     <tr>
         <td colspan="1" rowspan="1">
-            <p>FCRM Note</p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="1">
             <p>CRM Communication Status</p>
         </td>
     </tr>
     <tr>
         <td colspan="1" rowspan="1">
             <p>CRM Status Change Log</p>
-        </td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="1">
-            <p>CRM Contacts</p>
         </td>
     </tr>
     <tr>
